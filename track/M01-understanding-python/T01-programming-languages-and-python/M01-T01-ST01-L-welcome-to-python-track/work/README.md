@@ -2,26 +2,26 @@
 
 ## My Name
 
-Write your name.
+Harshitha
 
 ## What I Learned in Foundation Month
 
-Write at least three things you learned.
+Basics,logics,Loops,Strings.
 
 ## Why I Selected Python
 
-Write your reason in your own words.
+Easy syntax,readeble code.
 
 ## My Career Goal
 
-Write the role you want to achieve.
+Python developer.
 
 ## What I Understood Today
 
 Complete these sentences:
 
-Programming means:
+Programming means:logic building
 
-Python is:
+Python is:programming language and interpreted language.
 
-In this track, I will learn:
+In this track, I will learn:python backend and fronted.
