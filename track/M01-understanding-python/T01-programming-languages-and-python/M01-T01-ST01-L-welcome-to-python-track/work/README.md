@@ -73,3 +73,32 @@ Python helps me:to solve a problem
 
 Syntax tells me:how to write code
 
+# Why Programming Languages Exist
+
+## Why Does a Computer Need Instructions?
+
+Beacause i doesn't take decisions by its own. so we have give clear instructions to perform a task.
+
+## Why Can We Not Build Applications Using Normal Human Language?
+
+Beacause it can't understand human language and it doesn't ask questions for clarity.so we have to give clear instructions.
+
+## What Problem Do Programming Languages Solve?
+
+To create Applications,websites and software.
+
+## Why Is Machine Language Difficult for Humans?
+
+MLL uses 0's and 1's to write a code but humans can't understand this language.
+
+## How Does Python Help?
+
+python is a programming language which is easy to understand and write a code.
+
+## My Final Understanding
+
+A programming language acts as a bridge between:humans and computer.
+
+Python allows a developer to:solve problems.
+
+A computer follows:instructions.
